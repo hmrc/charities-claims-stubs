@@ -14,13 +14,14 @@
  * limitations under the License.
  */
 
-package uk.gov.hmrc.charitiesclaimsstubs.controllers
+package uk.gov.hmrc.charitiesclaimsstubs.controllers.formp
 
 import com.google.inject.Inject
 import play.api.libs.json.Json
 import play.api.mvc.{Action, AnyContent, BaseController, ControllerComponents}
 import uk.gov.hmrc.charitiesclaimsstubs.models.SaveUnregulatedDonationRequest
 import uk.gov.hmrc.charitiesclaimsstubs.repositories.UnregulatedDonationsRepository
+
 import scala.concurrent.{ExecutionContext, Future}
 
 class FormpProxyController @Inject() (
